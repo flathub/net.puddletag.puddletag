@@ -125,8 +125,8 @@ modules:
       - sed -i '1s|#!python|#!/usr/bin/env python3|' /app/bin/puddletag
     sources:
       - type: archive
-        url: https://github.com/puddletag/puddletag/archive/refs/tags/2.5.0.tar.gz
-        sha256: aa04bd796a78ca726c91c28ade0b64a9d693cac307713728359dfc551d250815
+        url: https://github.com/puddletag/puddletag/archive/refs/tags/3.0.0.tar.gz
+        sha256: 65eeb4161b4df1fcf959c745d4818c078e5f447f1f64e1bd55952449bd507da8
         x-checker-data:
           type: anitya
           project-id: 3727
